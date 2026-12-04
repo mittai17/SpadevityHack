@@ -1,0 +1,6 @@
+{
+  "name": "Spadevity Hackathon 2026",
+  "description": "Official portal for the Spadevity Hackathon — Open Innovation (5–28 Dec 2026), 36-Hour Online Grand Finale (2–3 Jan 2027), and team registration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
