@@ -1,6 +1,6 @@
 import {ExternalLink} from 'lucide-react';
 import {useState} from 'react';
-import {LOGO_PATH, UNSTOP_URL} from '../data/hackathon';
+import {LOGO_PATH, PS_URL, UNSTOP_URL} from '../data/hackathon';
 
 export function RegistrationSection() {
   const [logoError, setLogoError] = useState(false);
@@ -17,8 +17,8 @@ export function RegistrationSection() {
             <em className="font-serif-it text-[#f0d7ff]">Register on Unstop.</em>
           </h2>
           <p className="mx-auto mt-4 max-w-xl text-sm leading-relaxed text-[#ffffeb]/75 sm:text-base">
-            Team registrations and Round 1 project submissions (5th–28th December 2026) are
-            conducted exclusively on our official Unstop competition portal.
+            Round 1 registration and project submissions (5th–25th December 2026) are completely
+            free and conducted on our official Unstop portal.
           </p>
         </div>
 
@@ -37,15 +37,15 @@ export function RegistrationSection() {
 
           <div className="p-6 text-center sm:p-10">
             <p className="text-xs font-bold uppercase tracking-[0.14em] text-[#34d399]">
-              Round 1 Open Innovation · 5th–28th December 2026
+              Round 1 Open Innovation · Deadline 25th December 2026, 11:59 PM IST
             </p>
             <h3 className="font-display mx-auto mt-3 max-w-xl text-2xl font-bold leading-snug text-[#ffffeb] sm:text-4xl">
               Submit your working prototype &amp; project abstract on{' '}
               <em className="font-serif-it text-[#f0d7ff]">Unstop.</em>
             </h3>
             <p className="mx-auto mt-3 max-w-lg text-sm leading-relaxed text-[#ffffeb]/75">
-              2–3 members per team · Inter-college &amp; inter-department teams allowed · No PPT
-              submission required.
+              2–3 members per team · Inter-college &amp; inter-department teams allowed · Round 1
+              Free · No PPT required.
             </p>
 
             <div className="mt-7 flex flex-wrap items-center justify-center gap-4">
@@ -55,7 +55,7 @@ export function RegistrationSection() {
                 rel="noopener noreferrer"
                 className="inline-flex h-[56px] items-center gap-2.5 rounded-full border-2 border-[#1a1a1a] bg-[#f0d7ff] px-8 text-base font-bold text-[#1a1a1a] shadow-[0_0_0_6px_rgba(255,255,255,0.08)] transition-colors hover:bg-white"
               >
-                Register &amp; Submit on Unstop
+                Register Free on Unstop
                 <ExternalLink className="h-4 w-4" aria-hidden="true" />
               </a>
             </div>
@@ -86,7 +86,7 @@ export function RegistrationSection() {
                 ideas into impactful solutions.
               </p>
               <span className="mt-4 inline-flex h-8 items-center rounded-full border-[1.5px] border-[#ffa946] px-3.5 text-xs font-semibold text-[#ffa946]">
-                5 Dec 2026 – 17 Jan 2027 · Online
+                5 Dec 2026 – 6 Jan 2027 · Online
               </span>
             </div>
 
@@ -95,16 +95,16 @@ export function RegistrationSection() {
                 Sections
               </b>
               <a href="#eligibility" className="transition-colors hover:text-[#f0d7ff]">
-                Eligibility
+                Eligibility &amp; Fees
               </a>
               <a href="#rounds" className="transition-colors hover:text-[#f0d7ff]">
                 Rounds
               </a>
+              <a href="#rewards" className="transition-colors hover:text-[#f0d7ff]">
+                Prizes &amp; Awards
+              </a>
               <a href="#timeline" className="transition-colors hover:text-[#f0d7ff]">
                 Event Timeline
-              </a>
-              <a href="#statements" className="transition-colors hover:text-[#f0d7ff]">
-                Problem Statements
               </a>
               <a href="#faq" className="transition-colors hover:text-[#f0d7ff]">
                 FAQ
@@ -113,7 +113,7 @@ export function RegistrationSection() {
 
             <div className="flex flex-col items-start gap-2.5">
               <b className="mb-1 text-xs font-bold uppercase tracking-[0.12em] text-white">
-                Registration &amp; Updates
+                Portals &amp; Dates
               </b>
               <a
                 href={UNSTOP_URL}
@@ -124,8 +124,17 @@ export function RegistrationSection() {
                 Register on Unstop Portal
                 <ExternalLink className="h-3.5 w-3.5" aria-hidden="true" />
               </a>
+              <a
+                href={PS_URL}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-1.5 text-white transition-colors hover:text-[#f0d7ff]"
+              >
+                Problem Statements (spadevity.tech/ps)
+                <ExternalLink className="h-3.5 w-3.5" aria-hidden="true" />
+              </a>
               <p className="tabular-nums mt-2 text-xs text-[#ffffeb]/55">
-                Results: 17th January 2027 · 7:00 PM IST
+                Results: 6th January 2027 · 7:00 PM IST
               </p>
             </div>
           </div>

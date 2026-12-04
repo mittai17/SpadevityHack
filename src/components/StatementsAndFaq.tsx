@@ -1,6 +1,6 @@
 import {ExternalLink, Lock} from 'lucide-react';
 import {useEffect, useState} from 'react';
-import {OPEN_INNOVATION_DOMAINS, UNSTOP_URL} from '../data/hackathon';
+import {OPEN_INNOVATION_DOMAINS, PS_URL, UNSTOP_URL} from '../data/hackathon';
 
 interface FaqItem {
   id: string;
@@ -14,37 +14,37 @@ const FAQ_ITEMS: FaqItem[] = [
     id: '01',
     cat: 'eligibility',
     q: 'What is the team size and eligibility criteria?',
-    a: 'Teams must consist of 2–3 members. Inter-college and inter-department teams are allowed, and participants from all departments are welcome.',
+    a: 'Team size must be 2–3 members. Inter-college and inter-department teams are allowed, and participants from all departments are welcome.',
   },
   {
     id: '02',
-    cat: 'rounds',
-    q: 'What do we need to submit in Round 1 (Open Innovation)?',
-    a: 'Between 5th and 28th December 2026, register your team and submit a working project prototype along with a project abstract explaining the problem, proposed solution, and innovation. No PPT submission is required.',
+    cat: 'eligibility',
+    q: 'Is there any registration or participation fee?',
+    a: 'Round 1 registration and project submission is completely free for all participants. A participation fee of ₹100 per participant applies only to shortlisted finalist teams advancing to Round 2 (to be paid by 31st December 2026). Teams not shortlisted pay nothing.',
   },
   {
     id: '03',
     cat: 'rounds',
-    q: 'Are there fixed problem statements for Round 1?',
-    a: 'No. Round 1 is Open Innovation—teams are free to explore any domain, identify real-world challenges, and build innovative solutions without problem statement restrictions.',
+    q: 'What do we need to submit in Round 1 (Open Innovation)?',
+    a: 'Submit a working project prototype along with a project abstract explaining the problem, proposed solution, and innovation through Unstop by 25th December 2026 at 11:59 PM IST. No PPT submission is required.',
   },
   {
     id: '04',
     cat: 'rounds',
-    q: 'When and where are Round 2 problem statements released?',
-    a: 'Exclusive Grand Finale problem statements will be officially released on this Website on 2nd January 2027, the day the 36-hour online hackathon begins.',
+    q: 'When is the Round 1 shortlist announced?',
+    a: 'Shortlisted teams qualifying for the Grand Finale will be officially announced on 28th December 2026 at 9:00 PM IST.',
   },
   {
     id: '05',
     cat: 'rounds',
-    q: 'How does Round 2 (Grand Finale) work?',
-    a: 'Only teams shortlisted from Round 1 qualify for the Grand Finale on 2nd–3rd January 2027. It is a 36-hour online hackathon judged on technical expertise, creativity, teamwork, and problem-solving.',
+    q: 'When and where are Round 2 problem statements released?',
+    a: 'Exclusive Grand Finale problem statements will be officially released on spadevity.tech/ps at the start of the hackathon on 2nd January 2027 at 11:00 AM IST.',
   },
   {
     id: '06',
-    cat: 'eligibility',
-    q: 'When will final results be announced?',
-    a: 'The final results and winners will be officially announced on 17th January 2027 at 7:00 PM IST.',
+    cat: 'rounds',
+    q: 'What are the Grand Finale timings and result date?',
+    a: 'Round 2 runs online for 36 hours from 2nd January 2027 (11:00 AM IST) to 3rd January 2027 (11:00 PM IST). Final results and winners will be announced on 6th January 2027 at 7:00 PM IST. All prizes and certificates are released within 10 days after the event.',
   },
 ];
 
@@ -58,7 +58,7 @@ export function StatementsAndFaq() {
     return () => window.clearInterval(id);
   }, []);
 
-  const releaseMs = Date.parse('2027-01-02T09:00:00+05:30');
+  const releaseMs = Date.parse('2027-01-02T11:00:00+05:30');
   const daysUntilRelease = Math.max(0, Math.ceil((releaseMs - nowMs) / (1000 * 60 * 60 * 24)));
 
   const visibleFaqs =
@@ -73,29 +73,49 @@ export function StatementsAndFaq() {
             <div className="max-w-2xl">
               <div className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-[0.14em] text-[#1a1a1a]">
                 <Lock className="h-3.5 w-3.5" aria-hidden="true" />
-                <span>Round 2 Problem Statements · 2nd January 2027</span>
+                <span>Round 2 Problem Statements · 2nd January 2027, 11:00 AM IST</span>
               </div>
               <h2 className="font-display mt-3 text-3xl font-bold leading-tight tracking-[-0.03em] text-[#1a1a1a] sm:text-4xl">
-                Official statements unlock here on{' '}
-                <em className="font-serif-it text-[#0041ca]">hackathon day.</em>
+                Official statements release on{' '}
+                <em className="font-serif-it text-[#0041ca]">spadevity.tech/ps.</em>
               </h2>
               <p className="mt-3 text-sm leading-relaxed text-[#1a1a1a]/85 sm:text-base">
-                For Round 1 (5–28 Dec 2026), explore any Open Innovation domain freely. For the
-                36-hour Round 2 Grand Finale (2–3 Jan 2027), exclusive problem statements will be
-                officially released on this Website on 2nd January 2027.
+                For Round 1 (5–25 Dec 2026), explore any Open Innovation domain freely on Unstop.
+                For the 36-hour Round 2 Grand Finale (2–3 Jan 2027), exclusive problem statements
+                will be officially released on{' '}
+                <a
+                  href={PS_URL}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="font-bold underline decoration-[#0041ca]"
+                >
+                  https://spadevity.tech/ps
+                </a>{' '}
+                at 11:00 AM IST on 2nd January 2027.
               </p>
             </div>
 
-            <div className="shrink-0 rounded-[18px] border-2 border-[#1a1a1a] bg-white px-6 py-4 shadow-[4px_4px_0_#1a1a1a]">
-              <div className="text-[11px] font-bold uppercase tracking-[0.12em] text-[#8c8c80]">
-                Statement Release
+            <div className="flex shrink-0 flex-col gap-3 rounded-[18px] border-2 border-[#1a1a1a] bg-white px-6 py-4 shadow-[4px_4px_0_#1a1a1a]">
+              <div>
+                <div className="text-[11px] font-bold uppercase tracking-[0.12em] text-[#8c8c80]">
+                  Statement Release
+                </div>
+                <div className="font-display tabular-nums mt-1 text-3xl font-bold text-[#1a1a1a]">
+                  {daysUntilRelease} {daysUntilRelease === 1 ? 'Day' : 'Days'}
+                </div>
+                <div className="tabular-nums mt-0.5 text-xs font-semibold text-[#0041ca]">
+                  2 Jan 2027 · 11:00 AM IST
+                </div>
               </div>
-              <div className="font-display tabular-nums mt-1 text-3xl font-bold text-[#1a1a1a]">
-                {daysUntilRelease} {daysUntilRelease === 1 ? 'Day' : 'Days'}
-              </div>
-              <div className="tabular-nums mt-0.5 text-xs font-semibold text-[#0041ca]">
-                2nd January 2027 · Website
-              </div>
+              <a
+                href={PS_URL}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex h-9 items-center justify-center gap-1.5 rounded-lg border-[1.5px] border-[#1a1a1a] bg-[#ffffeb] px-3 text-xs font-bold text-[#1a1a1a] transition-colors hover:bg-[#ffa946]"
+              >
+                Open spadevity.tech/ps
+                <ExternalLink className="h-3.5 w-3.5" aria-hidden="true" />
+              </a>
             </div>
           </div>
 
@@ -186,7 +206,7 @@ export function StatementsAndFaq() {
                       : 'border-transparent text-[#8c8c80] hover:bg-[#f6f6e0] hover:text-[#1a1a1a]'
                   }`}
                 >
-                  <span>Eligibility &amp; results</span>
+                  <span>Eligibility &amp; fees</span>
                   <b
                     className={`grid h-6 min-w-[28px] place-items-center rounded-full text-xs font-bold ${
                       filter === 'eligibility'
@@ -204,7 +224,7 @@ export function StatementsAndFaq() {
                   Official Listing
                 </h3>
                 <p className="mt-1.5 text-sm text-[#4a4a43]">
-                  View competition announcements and details on Unstop.
+                  Register your team and submit Round 1 directly on Unstop.
                 </p>
                 <a
                   href={UNSTOP_URL}

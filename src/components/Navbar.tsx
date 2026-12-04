@@ -5,8 +5,8 @@ import {LOGO_PATH, UNSTOP_URL} from '../data/hackathon';
 const NAV_LINKS = [
   {label: 'Eligibility', href: '#eligibility'},
   {label: 'Rounds', href: '#rounds'},
+  {label: 'Rewards', href: '#rewards'},
   {label: 'Timeline', href: '#timeline'},
-  {label: 'Statements', href: '#statements'},
   {label: 'FAQ', href: '#faq'},
 ];
 

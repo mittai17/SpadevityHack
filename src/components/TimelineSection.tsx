@@ -13,7 +13,7 @@ export function TimelineSection() {
       <div className="mx-auto max-w-[1320px] px-5 sm:px-8 lg:px-14">
         <div className="mx-auto max-w-3xl text-center">
           <p className="text-xs font-bold uppercase tracking-[0.16em] text-[#8c8c80]">
-            Schedule &amp; Deadlines
+            Event Timeline
           </p>
           <h2 className="font-display mt-3 text-4xl font-semibold leading-[1.04] tracking-[-0.03em] text-[#1a1a1a] [text-wrap:balance] sm:text-5xl lg:text-6xl">
             Every key date, <em className="font-serif-it text-[#0041ca]">on one track.</em>
@@ -25,8 +25,8 @@ export function TimelineSection() {
           <div className="flex flex-col items-start justify-between gap-4 sm:flex-row sm:items-end">
             <div>
               <span className="tabular-nums text-xs font-bold uppercase tracking-[0.12em] text-[#8c8c80]">
-                Milestone {String(selectedIdx + 1).padStart(2, '0')} of 05 ·{' '}
-                {activeItem.dateLabel}
+                Milestone {String(selectedIdx + 1).padStart(2, '0')} of{' '}
+                {String(TIMELINE_ITEMS.length).padStart(2, '0')} · {activeItem.dateLabel}
               </span>
               <h3 className="font-display mt-2 text-2xl font-bold tracking-tight text-[#1a1a1a] sm:text-4xl">
                 <span className="rounded-md bg-[#f0d7ff] px-2 py-0.5">{activeItem.event}</span>
@@ -35,14 +35,14 @@ export function TimelineSection() {
                 {activeItem.detail}
               </p>
             </div>
-            <span className="hidden text-[11px] font-bold uppercase tracking-[0.12em] text-[#8c8c80] md:inline">
+            <span className="hidden text-[11px] font-bold uppercase tracking-[0.12em] text-[#8c8c80] lg:inline">
               Select a milestone node
             </span>
           </div>
 
-          {/* Horizontal Interactive Milestone Rail */}
-          <div className="mt-10 hidden md:block">
-            <div className="relative mx-6 my-12 h-16">
+          {/* Horizontal Interactive Milestone Rail (8 nodes) */}
+          <div className="mt-10 hidden lg:block">
+            <div className="relative mx-4 my-12 h-16">
               <div
                 aria-hidden="true"
                 className="absolute inset-x-0 top-1/2 h-[2px] -translate-y-1/2 bg-[#e4e4d0]"
@@ -75,10 +75,7 @@ export function TimelineSection() {
                         }`}
                       />
                       <span className="tabular-nums mt-3 whitespace-nowrap text-xs font-bold text-[#1a1a1a]">
-                        {item.dateLabel.replace(', 7:00 PM IST', '')}
-                      </span>
-                      <span className="mt-0.5 max-w-[140px] truncate text-[11px] font-medium text-[#4a4a43]">
-                        {item.event}
+                        {item.shortDate}
                       </span>
                     </button>
                   );
@@ -102,7 +99,7 @@ export function TimelineSection() {
                     scope="col"
                     className="px-5 py-3.5 text-xs font-bold uppercase tracking-[0.12em] text-[#1a1a1a] sm:text-right"
                   >
-                    Date
+                    Date &amp; Time
                   </th>
                 </tr>
               </thead>

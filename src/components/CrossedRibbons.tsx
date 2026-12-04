@@ -1,7 +1,7 @@
 const RIBBON_TOP = [
   'Innovate beyond boundaries',
-  'Round 1: 5–28 Dec 2026',
-  'Working prototype + abstract',
+  'Round 1: 5–25 Dec 2026 (Free)',
+  '₹16,000 Cash Prizes',
   'No PPT required',
   '2–3 members per team',
 ];
@@ -10,8 +10,8 @@ const RIBBON_BOTTOM = [
   'Build without limits',
   '36-Hour Online Finale',
   '2–3 January 2027',
-  'Inter-college teams allowed',
-  'Results 17 Jan · 7:00 PM IST',
+  '3 Special Recognition Awards',
+  'Results 6 Jan · 7:00 PM IST',
 ];
 
 export function CrossedRibbons() {
@@ -21,7 +21,7 @@ export function CrossedRibbons() {
       className="relative overflow-hidden bg-[#ffffeb] py-16 sm:py-20"
     >
       <div className="relative flex h-[210px] items-center justify-center sm:h-[230px]">
-        {/* Ribbon 2 (Behind, rotated +3deg, Lavender) */}
+        {/* Ribbon 2 (Behind, rotated +3.5deg, Lavender) */}
         <div
           aria-hidden="true"
           className="absolute left-[-10%] top-1/2 flex h-[56px] w-[120%] -translate-y-1/2 rotate-[3.5deg] items-center overflow-hidden border-y-2 border-[#1a1a1a] bg-[#f0d7ff] text-[#1a1a1a]"

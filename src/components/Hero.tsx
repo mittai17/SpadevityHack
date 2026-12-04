@@ -1,4 +1,4 @@
-import {Calendar, Clock, ExternalLink, Users} from 'lucide-react';
+import {Calendar, ExternalLink, IndianRupee, Users} from 'lucide-react';
 import {useEffect, useState} from 'react';
 import {
   getNextMilestoneCountdown,
@@ -46,7 +46,7 @@ export function Hero() {
             </div>
 
             <p className="mt-6 text-xs font-semibold uppercase tracking-[0.14em] text-[#34d399] sm:text-sm">
-              Round 1: 5–28 Dec 2026 · Grand Finale: 2–3 Jan 2027
+              Round 1: 5–25 Dec 2026 (Free) · Grand Finale: 2–3 Jan 2027
             </p>
 
             <h1 className="font-display mt-3 text-4xl font-semibold leading-[0.98] tracking-[-0.035em] text-[#ffffeb] [text-wrap:balance] sm:text-6xl lg:text-[4.5rem]">
@@ -56,7 +56,8 @@ export function Hero() {
 
             <p className="mt-5 max-w-[34em] text-base leading-relaxed text-[#ffffeb]/80 sm:text-lg">
               Unleash your creativity, challenge conventional thinking, and transform innovative
-              ideas into impactful solutions. Turn ideas into impact across two focused rounds.
+              ideas into impactful solutions. Compete with talented innovators, showcase your
+              skills, and stand a chance to win exciting cash prizes!
             </p>
 
             <div className="mt-7 flex flex-wrap items-center gap-3.5">
@@ -66,7 +67,7 @@ export function Hero() {
                 rel="noopener noreferrer"
                 className="inline-flex h-[54px] shrink-0 items-center gap-2.5 whitespace-nowrap rounded-xl border-2 border-[#1a1a1a] bg-[#f0d7ff] px-6 text-base font-semibold text-[#1a1a1a] shadow-[4px_4px_0_#ffffeb] transition-colors hover:bg-white"
               >
-                Register on Unstop
+                Register Free on Unstop
                 <ExternalLink className="h-4 w-4" aria-hidden="true" />
               </a>
 
@@ -74,7 +75,7 @@ export function Hero() {
                 href="#rounds"
                 className="inline-flex h-[54px] shrink-0 items-center gap-2 whitespace-nowrap rounded-xl border-2 border-[#ffffeb]/25 bg-[#1f1f1f] px-5 text-sm font-semibold text-[#ffffeb] transition-colors hover:border-[#f0d7ff] hover:text-[#f0d7ff]"
               >
-                Explore Rounds &amp; Rules
+                Explore Rounds &amp; Prizes
               </a>
             </div>
 
@@ -85,22 +86,22 @@ export function Hero() {
                   <Calendar className="h-4 w-4" aria-hidden="true" />
                 </span>
                 <dt className="text-[11px] font-bold uppercase tracking-[0.14em] text-[#ffffeb]/60">
-                  Round 1
+                  Round 1 Deadline
                 </dt>
                 <dd className="tabular-nums text-base font-semibold text-[#ffffeb]">
-                  5–28 Dec 2026
+                  25 Dec · 11:59 PM
                 </dd>
               </div>
 
               <div className="grid grid-cols-[36px_1fr] items-center gap-x-3 sm:border-l sm:border-[#ffffeb]/15 sm:px-5">
                 <span className="row-span-2 flex h-9 w-9 items-center justify-center rounded-lg border border-[#ffffeb]/20 bg-[#1e1e1e] text-[#ffa946]">
-                  <Clock className="h-4 w-4" aria-hidden="true" />
+                  <IndianRupee className="h-4 w-4" aria-hidden="true" />
                 </span>
                 <dt className="text-[11px] font-bold uppercase tracking-[0.14em] text-[#ffffeb]/60">
-                  36-Hr Finale
+                  Cash Prizes
                 </dt>
                 <dd className="tabular-nums text-base font-semibold text-[#ffffeb]">
-                  2–3 Jan 2027
+                  ₹16,000 + Awards
                 </dd>
               </div>
 
@@ -189,8 +190,8 @@ export function Hero() {
               </div>
 
               <div className="flex flex-wrap items-center justify-between gap-3 border-t border-[#ffffeb]/15 bg-[#191919] px-6 py-4 text-xs text-[#ffffeb]/80">
-                <span>Result Announcement: 17th January 2027 at 7:00 PM IST</span>
-                <span className="font-semibold text-[#34d399]">Hosted on Unstop</span>
+                <span>Result Announcement: 6th January 2027 at 7:00 PM IST</span>
+                <span className="font-semibold text-[#34d399]">Round 1 Free · No PPT</span>
               </div>
             </div>
           </div>
